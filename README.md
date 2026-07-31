@@ -107,6 +107,7 @@ Loopback never receives wallet private keys or seed phrases. Wallet-sensitive ac
 ## Project documentation
 
 - [PRD.md](PRD.md) — requirements and user journeys
+- [docs/brand.md](docs/brand.md) — production logo assets and usage rules
 - [docs/architecture.md](docs/architecture.md) — trust boundaries and invariants
 - [docs/acceptance.md](docs/acceptance.md) — real-wallet acceptance runbook
 - [docs/operations.md](docs/operations.md) — monitoring, incident, and rollback runbook

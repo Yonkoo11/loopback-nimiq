@@ -82,12 +82,7 @@ button:disabled {
 .brand-loop {
   width: 32px;
   height: 32px;
-  border: 2px solid var(--leaf);
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  color: var(--leaf);
-  font: 700 18px "DM Sans";
+  display: block;
 }
 .role-label,
 .secure-label {

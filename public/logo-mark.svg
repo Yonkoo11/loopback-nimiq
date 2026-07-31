@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <mask id="return-seam"><rect width="128" height="128" fill="white"/><rect x="49" y="91" width="8" height="24" fill="black"/></mask>
+  <g mask="url(#return-seam)" fill="none" stroke="#176b43" stroke-width="16" stroke-linejoin="round">
+    <path d="M42 25h43c11 0 20 9 20 20v38c0 11-9 20-20 20H43c-11 0-20-9-20-20V45c0-11 8-20 19-20Z" stroke-linecap="round"/>
+    <path d="M23 76v27h30" stroke-linecap="butt"/>
+  </g>
+</svg>

@@ -10,7 +10,7 @@ const db = openDatabase(config.databasePath);
 const app = createApp(db, config);
 
 if (existsSync("dist")) {
-  app.use("/assets/*", serveStatic({ root: "./dist" }));
+  app.use("*", serveStatic({ root: "./dist" }));
   app.get("*", serveStatic({ path: "./dist/index.html" }));
 }
 

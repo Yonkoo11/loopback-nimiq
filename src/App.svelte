@@ -189,7 +189,7 @@
 
 <div class:landing-shell={view === 'landing'} class="app-shell">
   <header class:landing-header={view === 'landing'} class="app-header">
-    <a class="brand" href="/" aria-label="Loopback home"><span class="brand-loop" aria-hidden="true">↺</span>Loopback</a>
+    <a class="brand" href="/" aria-label="Loopback home"><img class="brand-loop" src="/logo-mark.svg" alt="" />Loopback</a>
     {#if view === 'landing'}
       <nav class="site-nav" aria-label="Site navigation"><a href="#how">How it works</a><a href="#roles">For merchants</a><a href="#nimiq">Why Nimiq</a></nav>
       <button class="header-action" onclick={() => view = 'receipt'}>Try the demo</button>
@@ -239,7 +239,7 @@
 
       <section class="final-cta"><span class="return-ring" aria-hidden="true">↺</span><span class="eyebrow inverse">Bring the deposit back</span><h2>Make reusable packaging<br />easier to trust.</h2><p>Explore the complete customer and merchant experience in browser preview. Real wallet actions require Nimiq Pay.</p><div><button class="lime-action" onclick={() => view = 'receipt'}>Try the customer flow</button><button class="outline-light" onclick={() => view = 'merchant'}>Open merchant workspace</button></div></section>
 
-      <footer class="site-footer"><a class="brand footer-brand" href="/"><span class="brand-loop" aria-hidden="true">↺</span>Loopback</a><p>Refundable deposits in NIM. Built for Nimiq Pay.</p><span>Browser preview · No transaction sent</span></footer>
+      <footer class="site-footer"><a class="brand footer-brand" href="/"><img class="brand-loop" src="/logo-mark.svg" alt="" />Loopback</a><p>Refundable deposits in NIM. Built for Nimiq Pay.</p><span>Browser preview · No transaction sent</span></footer>
     {:else if view === 'receipt'}
       <section class="customer-layout">
         <header class="page-intro"><span class="eyebrow">Your open loop</span><h1>One cup out.<br />One deposit back.</h1><p>The receipt keeps the payment, physical return, and verified refund in one place.</p></header>
