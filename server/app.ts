@@ -1,6 +1,7 @@
 import { randomUUID } from "node:crypto";
 import type { DatabaseSync } from "node:sqlite";
 import { Hono, type Context } from "hono";
+import { bodyLimit } from "hono/body-limit";
 import { cors } from "hono/cors";
 import { getCookie, setCookie } from "hono/cookie";
 import { logger } from "hono/logger";
@@ -63,6 +64,13 @@ export function createApp(db: DatabaseSync, config: AppConfig) {
       allowMethods: ["GET", "POST", "OPTIONS"],
       credentials: true,
       maxAge: 600,
+    }),
+  );
+  app.use(
+    "/api/*",
+    bodyLimit({
+      maxSize: 16 * 1024,
+      onError: (c) => c.json({ error: "Request body is too large." }, 413),
     }),
   );
   app.onError((error, c) => {
@@ -194,7 +202,7 @@ export function createApp(db: DatabaseSync, config: AppConfig) {
   app.post("/api/deposits/:id/payment-candidate", async (c) => {
     const body = z
       .object({
-        serializedTransaction: z.string().min(20),
+        serializedTransaction: z.string().min(20).max(4096),
         expectedVersion: z.number().int().nonnegative(),
       })
       .parse(await c.req.json());
@@ -263,7 +271,7 @@ export function createApp(db: DatabaseSync, config: AppConfig) {
     const merchant = requireMerchant(c);
     const body = z
       .object({
-        serializedTransaction: z.string().min(20),
+        serializedTransaction: z.string().min(20).max(4096),
         expectedVersion: z.number().int().nonnegative(),
       })
       .parse(await c.req.json());
