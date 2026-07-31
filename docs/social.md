@@ -23,7 +23,7 @@ The wallet callback is never treated as payment proof. Loopback independently ve
 Built for the Nimiq Mini Apps Competition with Svelte, the Nimiq Mini Apps SDK, Nimiq Core/RPC, Hono, Node.js, SQLite, Zod, and Vitest.
 
 Live app: [LIVE_URL]
-Source: [GITHUB_URL]
+Source: https://github.com/Yonkoo11/loopback-nimiq
 
 #Nimiq #Web3 #BuildInPublic
 
@@ -36,7 +36,7 @@ Loopback lets a merchant issue a portable receipt, accept a NIM deposit in Nimiq
 Nimiq is load-bearing: account consent, signed merchant identity, consensus and block checks, native transactions with `LB1` memos, and independent RPC verification of both transfers.
 
 - Demo: [LIVE_URL]
-- Code: [GITHUB_URL]
+- Code: https://github.com/Yonkoo11/loopback-nimiq
 - Video: [VIDEO_URL]
 - Track: Nimiq Mini Apps Competition, Cycle 1
 - Built with: Nimiq Mini Apps SDK, Nimiq Core, Nimiq RPC, Svelte, Hono, Node.js, SQLite, Zod, Vitest

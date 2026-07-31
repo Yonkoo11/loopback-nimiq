@@ -23,5 +23,5 @@ Svelte 5, TypeScript, Vite, Nimiq Mini App SDK, Nimiq Core, Nimiq JSON-RPC, Hono
 ## Submission links
 
 - Live Mini App: pending approved deployment
-- Source repository: pending public repository creation
+- Source repository: https://github.com/Yonkoo11/loopback-nimiq
 - Demo video: pending real Nimiq Pay acceptance recording
