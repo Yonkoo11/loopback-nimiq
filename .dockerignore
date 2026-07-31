@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-server
+.loopback
+.git
+artifacts
+proposals
+coverage
+*.log

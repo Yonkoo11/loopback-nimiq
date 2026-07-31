@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: loopback-nimiq
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: LOOPBACK_ORIGIN
+        sync: false
+      - key: LOOPBACK_DATABASE_PATH
+        value: /var/data/loopback.sqlite
+      - key: NIMIQ_RPC_URL
+        value: https://rpc.nimiqwatch.com
+      - key: NIMIQ_NETWORK_ID
+        value: "24"
+      - key: NIMIQ_MIN_CONFIRMATIONS
+        value: "1"
+    disk:
+      name: loopback-data
+      mountPath: /var/data
+      sizeGB: 1

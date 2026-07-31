@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f7f4e9"/>
+  <circle cx="965" cy="315" r="185" fill="#d9ff55" opacity=".75"/>
+  <circle cx="965" cy="315" r="122" fill="none" stroke="#155b3b" stroke-width="26" stroke-dasharray="575 192" stroke-linecap="round"/>
+  <path d="M1085 135v120H965" fill="none" stroke="#155b3b" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="88" y="120" fill="#155b3b" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="4">LOOPBACK · NIMIQ PAY</text>
+  <text x="88" y="255" fill="#102e20" font-family="Georgia, serif" font-size="86" font-weight="700">One item out.</text>
+  <text x="88" y="350" fill="#102e20" font-family="Georgia, serif" font-size="86" font-weight="700">One deposit back.</text>
+  <text x="92" y="440" fill="#426153" font-family="Arial, sans-serif" font-size="32">Refundable reusable-item deposits, verified in NIM.</text>
+  <rect x="88" y="500" width="360" height="66" fill="#155b3b"/>
+  <text x="125" y="544" fill="#f7f4e9" font-family="Arial, sans-serif" font-size="27" font-weight="700">BRING THE LOOP BACK</text>
+</svg>

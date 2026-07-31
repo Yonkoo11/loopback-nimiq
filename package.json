@@ -1,0 +1,44 @@
+{
+  "name": "loopback-nimiq",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "tsx watch server/index.ts",
+    "build": "vite build && tsup server/index.ts --format esm --platform node --target node22 --out-dir dist-server --sourcemap --external node:sqlite && node scripts/fix-server-build.mjs",
+    "start": "node dist-server/index.js",
+    "start:dev": "tsx server/index.ts",
+    "preview": "vite preview",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "quality": "npm run format:check && npm run check && npm test && npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@hono/node-server": "2.0.12",
+    "@nimiq/core": "2.7.2",
+    "@nimiq/mini-app-sdk": "0.1.0",
+    "hono": "4.12.33",
+    "qrcode": "1.5.4",
+    "svelte": "5.56.8",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "7.2.0",
+    "@testing-library/jest-dom": "7.0.0",
+    "@testing-library/svelte": "5.4.2",
+    "@types/node": "26.1.2",
+    "@types/qrcode": "1.5.6",
+    "jsdom": "30.0.1",
+    "prettier": "3.9.6",
+    "svelte-check": "4.7.4",
+    "tsup": "8.5.1",
+    "tsx": "4.23.1",
+    "typescript": "6.0.3",
+    "vite": "8.2.0",
+    "vitest": "4.1.10"
+  }
+}
