@@ -18,7 +18,7 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@hono/node-server": "2.0.12",
+    "@hono/node-server": "2.1.0",
     "@nimiq/core": "2.7.2",
     "@nimiq/mini-app-sdk": "0.1.0",
     "hono": "4.12.33",
