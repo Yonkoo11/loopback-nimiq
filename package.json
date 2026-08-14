@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "7.2.0",
-    "@testing-library/jest-dom": "7.0.0",
+    "@testing-library/jest-dom": "7.0.1",
     "@testing-library/svelte": "5.4.2",
     "@types/node": "26.1.2",
     "@types/qrcode": "1.5.6",
